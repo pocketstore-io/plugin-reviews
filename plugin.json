@@ -1,0 +1,6 @@
+{
+  "vendor": "pocketstore-io",
+  "name": "reviews",
+  "type": "plugin",
+  "prio": 90
+}
