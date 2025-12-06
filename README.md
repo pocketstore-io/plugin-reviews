@@ -1,1 +1,1 @@
-# Plugin PocketStore - reviews
+# Plugin PocketStore - product-reviews

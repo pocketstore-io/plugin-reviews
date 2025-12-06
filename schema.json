@@ -6,7 +6,7 @@
     "createRule": "@request.body.public = false",
     "updateRule": "public = false",
     "deleteRule": null,
-    "name": "reviews",
+    "name": "product_reviews",
     "type": "base",
     "fields": [
       {
